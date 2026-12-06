@@ -75,6 +75,7 @@ repositories {
         name = 'BlameJared'
         url = 'https://maven.blamejared.com/'
     }
+    mavenCentral()
     flatDir {
         dirs 'libs'
     }
@@ -92,6 +93,10 @@ dependencies {
     compileOnly("mezz.jei:jei-1.20.1-common-api:15.20.0.106") { transitive = false }
     compileOnly("mezz.jei:jei-1.20.1-forge-api:15.20.0.106") { transitive = false }
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+
+    testImplementation platform('org.junit:junit-bom:5.10.3')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
@@ -192,6 +197,10 @@ publishing {
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
+}
+
+tasks.named('test', Test) {
+    useJUnitPlatform()
 }
 
 // IntelliJ no longer downloads javadocs and sources by default, this tells Gradle to force IntelliJ to do it.
