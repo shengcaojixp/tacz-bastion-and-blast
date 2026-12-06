@@ -1,0 +1,32 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "vests",
+  "faction": "us",
+  "tier": 2,
+  "sort_order": 238,
+  "result": {
+    "item": "tacz_bnb:shoulder_module_iba",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:string"
+      },
+      "count": 4
+    }
+  ]
+}

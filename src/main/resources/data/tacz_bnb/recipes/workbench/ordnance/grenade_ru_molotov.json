@@ -1,0 +1,38 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "ordnance",
+  "category": "fire_chem",
+  "faction": "ru",
+  "tier": 1,
+  "sort_order": 32,
+  "result": {
+    "item": "tacz_bnb:grenade_ru_molotov",
+    "count": 4
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:glass"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "minecraft:coals"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "tag": "minecraft:wool"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:blaze_powder"
+      },
+      "count": 2
+    }
+  ]
+}

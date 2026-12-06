@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "tacz_bnb:block/ordnance_workbench" },
+    "facing=east": { "model": "tacz_bnb:block/ordnance_workbench", "y": 90 },
+    "facing=south": { "model": "tacz_bnb:block/ordnance_workbench", "y": 180 },
+    "facing=west": { "model": "tacz_bnb:block/ordnance_workbench", "y": 270 }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "helmet_modules",
+  "faction": "us",
+  "tier": 2,
+  "sort_order": 99,
+  "result": {
+    "item": "tacz_bnb:helmet_mod_strobe_manta",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "tag": "forge:dusts/redstone"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:glowstone_dust"
+      },
+      "count": 2
+    }
+  ]
+}

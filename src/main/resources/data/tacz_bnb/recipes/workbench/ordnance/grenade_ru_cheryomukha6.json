@@ -1,0 +1,38 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "ordnance",
+  "category": "fire_chem",
+  "faction": "ru",
+  "tier": 3,
+  "sort_order": 34,
+  "result": {
+    "item": "tacz_bnb:grenade_ru_cheryomukha6",
+    "count": 4
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:fermented_spider_eye"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:slime_ball"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "tag": "forge:gunpowder"
+      },
+      "count": 3
+    }
+  ]
+}

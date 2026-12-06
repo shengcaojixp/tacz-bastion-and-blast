@@ -1,0 +1,38 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "ordnance",
+  "category": "tools_crates",
+  "faction": "ru",
+  "tier": 3,
+  "sort_order": 75,
+  "result": {
+    "item": "tacz_bnb:tool_detonator_ru_pm4",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/copper"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "tag": "forge:dusts/redstone"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:amethyst_shard"
+      },
+      "count": 1
+    }
+  ]
+}

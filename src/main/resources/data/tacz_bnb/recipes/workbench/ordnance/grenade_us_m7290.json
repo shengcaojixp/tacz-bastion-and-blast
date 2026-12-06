@@ -1,0 +1,44 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "ordnance",
+  "category": "flash",
+  "faction": "us",
+  "tier": 4,
+  "sort_order": 9,
+  "result": {
+    "item": "tacz_bnb:grenade_us_m7290",
+    "count": 3
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "forge:gunpowder"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:glowstone_dust"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:amethyst_shard"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "tag": "forge:dusts/redstone"
+      },
+      "count": 4
+    }
+  ]
+}

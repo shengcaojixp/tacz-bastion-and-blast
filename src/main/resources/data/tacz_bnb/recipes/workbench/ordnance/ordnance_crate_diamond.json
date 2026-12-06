@@ -1,0 +1,38 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "ordnance",
+  "category": "tools_crates",
+  "faction": "neutral",
+  "tier": 4,
+  "sort_order": 82,
+  "result": {
+    "item": "tacz_bnb:ordnance_crate_diamond",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "tag": "forge:gems/diamond"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:obsidian"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:chest"
+      },
+      "count": 1
+    }
+  ]
+}

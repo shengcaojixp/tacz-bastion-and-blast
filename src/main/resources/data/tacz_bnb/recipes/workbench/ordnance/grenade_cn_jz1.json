@@ -1,0 +1,38 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "ordnance",
+  "category": "flash",
+  "faction": "cn",
+  "tier": 2,
+  "sort_order": 42,
+  "result": {
+    "item": "tacz_bnb:grenade_cn_jz1",
+    "count": 4
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "tag": "forge:gunpowder"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:glowstone_dust"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "forge:gems/quartz"
+      },
+      "count": 2
+    }
+  ]
+}

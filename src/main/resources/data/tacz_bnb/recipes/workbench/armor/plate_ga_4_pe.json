@@ -1,0 +1,32 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "plates",
+  "faction": "cn",
+  "tier": 2,
+  "sort_order": 304,
+  "result": {
+    "item": "tacz_bnb:plate_ga_4_pe",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:phantom_membrane"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 4
+    }
+  ]
+}

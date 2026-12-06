@@ -1,0 +1,38 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "helmet_modules",
+  "faction": "ru",
+  "tier": 2,
+  "sort_order": 50,
+  "result": {
+    "item": "tacz_bnb:helmet_mod_nvg_1pn138",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "tag": "forge:dusts/redstone"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:amethyst_shard"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:glow_ink_sac"
+      },
+      "count": 1
+    }
+  ]
+}

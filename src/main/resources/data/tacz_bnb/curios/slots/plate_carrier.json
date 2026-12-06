@@ -1,0 +1,6 @@
+{
+  "order": 101,
+  "size": 1,
+  "icon": "tacz_bnb:slot/empty_plate_carrier_slot",
+  "validators": ["curios:tag"]
+}

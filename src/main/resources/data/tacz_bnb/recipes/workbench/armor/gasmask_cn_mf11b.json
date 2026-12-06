@@ -1,0 +1,38 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "helmets",
+  "faction": "cn",
+  "tier": 2,
+  "sort_order": 40,
+  "result": {
+    "item": "tacz_bnb:gasmask_cn_mf11b",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "tag": "minecraft:coals"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "forge:glass"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 2
+    }
+  ]
+}

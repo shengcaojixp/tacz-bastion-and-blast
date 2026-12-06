@@ -1,0 +1,32 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "helmet_modules",
+  "faction": "cn",
+  "tier": 1,
+  "sort_order": 109,
+  "result": {
+    "item": "tacz_bnb:helmet_mod_strobe_cn_ut10",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "tag": "forge:dusts/redstone"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:glowstone_dust"
+      },
+      "count": 2
+    }
+  ]
+}

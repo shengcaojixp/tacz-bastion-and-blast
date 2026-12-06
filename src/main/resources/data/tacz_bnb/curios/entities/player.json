@@ -1,0 +1,10 @@
+{
+  "entities": [
+    "minecraft:player"
+  ],
+  "slots": [
+    "tactical_helmet",
+    "plate_carrier",
+    "chest_rig"
+  ]
+}

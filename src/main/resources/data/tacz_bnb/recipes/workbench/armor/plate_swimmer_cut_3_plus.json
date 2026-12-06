@@ -1,0 +1,32 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "plates",
+  "faction": "us",
+  "tier": 2,
+  "sort_order": 283,
+  "result": {
+    "item": "tacz_bnb:plate_swimmer_cut_3_plus",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:terracotta"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      },
+      "count": 2
+    }
+  ]
+}

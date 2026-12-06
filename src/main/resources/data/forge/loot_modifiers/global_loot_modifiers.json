@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "entries": [
+    "tacz_bnb:tier1_starter_chests",
+    "tacz_bnb:tier2_pillager_outpost",
+    "tacz_bnb:tier2_military_chests",
+    "tacz_bnb:tier3_tactical_chests",
+    "tacz_bnb:tier4_endgame_chests"
+  ]
+}

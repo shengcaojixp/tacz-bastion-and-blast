@@ -1,0 +1,44 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "chest_rigs",
+  "faction": "ru",
+  "tier": 4,
+  "sort_order": 259,
+  "result": {
+    "item": "tacz_bnb:rig_ru_6sh117",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      },
+      "count": 10
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:string"
+      },
+      "count": 10
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "tag": "forge:gems/diamond"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:phantom_membrane"
+      },
+      "count": 3
+    }
+  ]
+}

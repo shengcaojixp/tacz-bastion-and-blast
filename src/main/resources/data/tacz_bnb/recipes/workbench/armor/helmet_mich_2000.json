@@ -1,0 +1,32 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "helmets",
+  "faction": "us",
+  "tier": 2,
+  "sort_order": 4,
+  "result": {
+    "item": "tacz_bnb:helmet_mich_2000",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 10
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "tag": "forge:gems/lapis"
+      },
+      "count": 3
+    }
+  ]
+}

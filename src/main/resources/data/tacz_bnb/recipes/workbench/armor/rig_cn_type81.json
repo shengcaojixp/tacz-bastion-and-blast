@@ -1,0 +1,32 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "chest_rigs",
+  "faction": "cn",
+  "tier": 1,
+  "sort_order": 263,
+  "result": {
+    "item": "tacz_bnb:rig_cn_type81",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:string"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "tag": "minecraft:wool"
+      },
+      "count": 2
+    }
+  ]
+}

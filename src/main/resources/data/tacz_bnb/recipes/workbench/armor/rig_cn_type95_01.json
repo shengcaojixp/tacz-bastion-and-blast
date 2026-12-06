@@ -1,0 +1,38 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "chest_rigs",
+  "faction": "cn",
+  "tier": 2,
+  "sort_order": 264,
+  "result": {
+    "item": "tacz_bnb:rig_cn_type95_01",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:string"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/copper"
+      },
+      "count": 2
+    }
+  ]
+}

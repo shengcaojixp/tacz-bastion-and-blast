@@ -1,0 +1,32 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "ordnance",
+  "category": "tools_crates",
+  "faction": "neutral",
+  "tier": 2,
+  "sort_order": 81,
+  "result": {
+    "item": "tacz_bnb:ordnance_crate_iron",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:iron_bars"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:chest"
+      },
+      "count": 1
+    }
+  ]
+}

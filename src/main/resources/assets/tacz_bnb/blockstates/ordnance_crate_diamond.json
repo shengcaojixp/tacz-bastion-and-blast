@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tacz_bnb:block/ordnance_crate_diamond"
+    },
+    "facing=east": {
+      "model": "tacz_bnb:block/ordnance_crate_diamond",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tacz_bnb:block/ordnance_crate_diamond",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tacz_bnb:block/ordnance_crate_diamond",
+      "y": 270
+    }
+  }
+}

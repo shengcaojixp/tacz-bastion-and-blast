@@ -1,0 +1,16 @@
+{
+  "type": "tacz_bnb:tactical_loot",
+  "conditions": [],
+  "target_tables": [
+    "minecraft:chests/bastion_treasure",
+    "minecraft:chests/bastion_hoglin_stable",
+    "minecraft:chests/bastion_other",
+    "minecraft:chests/ancient_city",
+    "minecraft:chests/end_city_treasure"
+  ],
+  "min_tier": 3,
+  "max_tier": 4,
+  "base_chance": 0.58,
+  "rolls": 3,
+  "pool_mode": "endgame"
+}

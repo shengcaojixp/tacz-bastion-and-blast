@@ -1,0 +1,12 @@
+{
+  "type": "tacz_bnb:tactical_loot",
+  "conditions": [],
+  "target_tables": [
+    "minecraft:chests/pillager_outpost"
+  ],
+  "min_tier": 1,
+  "max_tier": 2,
+  "base_chance": 0.68,
+  "rolls": 3,
+  "pool_mode": "outpost"
+}

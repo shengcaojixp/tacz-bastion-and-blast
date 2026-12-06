@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,part=main": { "model": "tacz_bnb:block/armor_workbench" },
+    "facing=north,part=aux": { "model": "tacz_bnb:block/armor_workbench" },
+    "facing=east,part=main": { "model": "tacz_bnb:block/armor_workbench", "y": 90 },
+    "facing=east,part=aux": { "model": "tacz_bnb:block/armor_workbench", "y": 90 },
+    "facing=south,part=main": { "model": "tacz_bnb:block/armor_workbench", "y": 180 },
+    "facing=south,part=aux": { "model": "tacz_bnb:block/armor_workbench", "y": 180 },
+    "facing=west,part=main": { "model": "tacz_bnb:block/armor_workbench", "y": 270 },
+    "facing=west,part=aux": { "model": "tacz_bnb:block/armor_workbench", "y": 270 }
+  }
+}

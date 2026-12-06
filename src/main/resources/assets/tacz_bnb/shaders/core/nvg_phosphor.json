@@ -1,0 +1,30 @@
+{
+  "blend": {
+    "func": "add",
+    "srcrgb": "one",
+    "dstrgb": "zero"
+  },
+  "vertex": "tacz_bnb:nvg_phosphor",
+  "fragment": "tacz_bnb:nvg_phosphor",
+  "attributes": [
+    "Position",
+    "UV0"
+  ],
+  "samplers": [
+    { "name": "DiffuseSampler" },
+    { "name": "ThermalSampler" },
+    { "name": "HandDepthSampler" },
+    { "name": "WorldDepthSampler" }
+  ],
+  "uniforms": [
+    { "name": "Aspect", "type": "float", "count": 1, "values": [ 1.7777 ] },
+    { "name": "Intensity", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "Time", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "BootBloom", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "PhosphorType", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "TubeShape", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "TexelSize", "type": "float", "count": 2, "values": [ 0.0005, 0.0009 ] },
+    { "name": "GrainScale", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "ThermalFusion", "type": "float", "count": 1, "values": [ 0.0 ] }
+  ]
+}

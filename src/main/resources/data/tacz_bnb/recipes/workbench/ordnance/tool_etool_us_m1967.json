@@ -1,0 +1,32 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "ordnance",
+  "category": "tools_crates",
+  "faction": "us",
+  "tier": 1,
+  "sort_order": 78,
+  "result": {
+    "item": "tacz_bnb:tool_etool_us_m1967",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 5
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:stick"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/copper"
+      },
+      "count": 1
+    }
+  ]
+}

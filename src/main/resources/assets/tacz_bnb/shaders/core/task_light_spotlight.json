@@ -1,0 +1,46 @@
+{
+  "blend": {
+    "func": "add",
+    "srcrgb": "one",
+    "dstrgb": "zero"
+  },
+  "vertex": "tacz_bnb:task_light_spotlight",
+  "fragment": "tacz_bnb:task_light_spotlight",
+  "attributes": [
+    "Position",
+    "UV0"
+  ],
+  "samplers": [
+    { "name": "DiffuseSampler" },
+    { "name": "DepthSampler" }
+  ],
+  "uniforms": [
+    { "name": "InvProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "LightCount", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "VolumetricSteps", "type": "float", "count": 1, "values": [ 28.0 ] },
+    { "name": "LightOrigin0", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 26.0 ] },
+    { "name": "SpotDir0", "type": "float", "count": 4, "values": [ 0.0, 0.0, -1.0, 1.0 ] },
+    { "name": "LightOrigin1", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 26.0 ] },
+    { "name": "SpotDir1", "type": "float", "count": 4, "values": [ 0.0, 0.0, -1.0, 1.0 ] },
+    { "name": "LightOrigin2", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 26.0 ] },
+    { "name": "SpotDir2", "type": "float", "count": 4, "values": [ 0.0, 0.0, -1.0, 1.0 ] },
+    { "name": "LightOrigin3", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 26.0 ] },
+    { "name": "SpotDir3", "type": "float", "count": 4, "values": [ 0.0, 0.0, -1.0, 1.0 ] },
+    { "name": "LightOrigin4", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 26.0 ] },
+    { "name": "SpotDir4", "type": "float", "count": 4, "values": [ 0.0, 0.0, -1.0, 1.0 ] },
+    { "name": "LightOrigin5", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 26.0 ] },
+    { "name": "SpotDir5", "type": "float", "count": 4, "values": [ 0.0, 0.0, -1.0, 1.0 ] },
+    { "name": "LightOrigin6", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 26.0 ] },
+    { "name": "SpotDir6", "type": "float", "count": 4, "values": [ 0.0, 0.0, -1.0, 1.0 ] },
+    { "name": "LightOrigin7", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 26.0 ] },
+    { "name": "SpotDir7", "type": "float", "count": 4, "values": [ 0.0, 0.0, -1.0, 1.0 ] },
+    { "name": "SpotColor0", "type": "float", "count": 3, "values": [ 1.0, 0.972, 0.910 ] },
+    { "name": "SpotColor1", "type": "float", "count": 3, "values": [ 1.0, 0.972, 0.910 ] },
+    { "name": "SpotColor2", "type": "float", "count": 3, "values": [ 1.0, 0.972, 0.910 ] },
+    { "name": "SpotColor3", "type": "float", "count": 3, "values": [ 1.0, 0.972, 0.910 ] },
+    { "name": "SpotColor4", "type": "float", "count": 3, "values": [ 1.0, 0.972, 0.910 ] },
+    { "name": "SpotColor5", "type": "float", "count": 3, "values": [ 1.0, 0.972, 0.910 ] },
+    { "name": "SpotColor6", "type": "float", "count": 3, "values": [ 1.0, 0.972, 0.910 ] },
+    { "name": "SpotColor7", "type": "float", "count": 3, "values": [ 1.0, 0.972, 0.910 ] }
+  ]
+}

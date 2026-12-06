@@ -1,0 +1,6 @@
+{
+  "order": 41,
+  "size": 1,
+  "icon": "tacz_bnb:slot/empty_tactical_helmet_slot",
+  "validators": ["curios:tag"]
+}

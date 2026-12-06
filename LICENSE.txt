@@ -1,0 +1,57 @@
+TACZ: Bastion & Blast (tacz_bastion) — Dual License
+Copyright (C) 2026 生草机XP
+
+This project is dual-licensed, separating source code and original creative assets:
+
+================================================================================
+1. SOURCE CODE — GNU General Public License v3.0 (GPL-3.0)
+================================================================================
+All Java source code (src/main/java/**), Mixins, Gradle build scripts, and
+non-artistic configuration/data files in this repository are licensed under
+the GNU General Public License, version 3 (GPL-3.0).
+
+You are free to view, copy, distribute, and modify the source code under the
+terms of the GNU GPL v3.0. Any derivative works distributing modified source
+code must also be licensed under the GNU GPL v3.0.
+
+Full license text: https://www.gnu.org/licenses/gpl-3.0.en.html
+
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+================================================================================
+2. ORIGINAL ASSETS — Creative Commons BY-NC-ND 4.0 (CC BY-NC-ND 4.0)
+================================================================================
+All original creative assets in this repository — including but not limited to
+3D Bedrock models (*.geo.json), textures (*.png), animations, sounds, icons,
+UI graphics, and localization creative text under src/main/resources/assets/**
+— are licensed under the Creative Commons Attribution-NonCommercial-
+NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
+
+Under CC BY-NC-ND 4.0:
+  - Attribution (BY): You must give appropriate credit to the author (生草机XP),
+    provide a link to the license, and indicate if changes were made.
+  - NonCommercial (NC): You may not use the assets for commercial purposes.
+  - NoDerivatives (ND): If you remix, transform, or build upon the models,
+    textures, or other assets, you may not distribute the modified material.
+
+Full license text: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+================================================================================
+3. MODPACKS & THIRD-PARTY NOTICES
+================================================================================
+- Inclusion of the unmodified mod JAR in non-commercial Minecraft modpacks is
+  permitted with attribution.
+- This mod is an independent addon for Timeless and Classics Zero (TACZ) and
+  runs on Minecraft Forge. All third-party trademarks and dependencies belong
+  to their respective owners.

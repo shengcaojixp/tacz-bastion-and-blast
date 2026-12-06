@@ -1,0 +1,10 @@
+{
+  "entities": [
+    "tacz_bnb:ballistic_dummy"
+  ],
+  "slots": [
+    "tactical_helmet",
+    "plate_carrier",
+    "chest_rig"
+  ]
+}

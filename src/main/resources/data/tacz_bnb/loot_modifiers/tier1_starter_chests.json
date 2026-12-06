@@ -1,0 +1,18 @@
+{
+  "type": "tacz_bnb:tactical_loot",
+  "conditions": [],
+  "target_tables": [
+    "minecraft:chests/village/village_weaponsmith",
+    "minecraft:chests/village/village_armorer",
+    "minecraft:chests/village/village_toolsmith",
+    "minecraft:chests/shipwreck_supply",
+    "minecraft:chests/shipwreck_treasure",
+    "minecraft:chests/ruined_portal",
+    "minecraft:chests/underwater_ruin_small"
+  ],
+  "min_tier": 1,
+  "max_tier": 1,
+  "base_chance": 0.42,
+  "rolls": 2,
+  "pool_mode": "starter"
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tacz_bnb:chemical_toxin",
+    "tacz_bnb:chemical_choke",
+    "tacz_bnb:chemical_acid",
+    "tacz_bnb:chemical_riot"
+  ]
+}

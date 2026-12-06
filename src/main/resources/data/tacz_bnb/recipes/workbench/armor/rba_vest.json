@@ -1,0 +1,38 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "vests",
+  "faction": "us",
+  "tier": 2,
+  "sort_order": 157,
+  "result": {
+    "item": "tacz_bnb:rba_vest",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 10
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:string"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/copper"
+      },
+      "count": 4
+    }
+  ]
+}

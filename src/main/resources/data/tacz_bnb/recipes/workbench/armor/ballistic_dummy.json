@@ -1,0 +1,38 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "misc",
+  "faction": "neutral",
+  "tier": 1,
+  "sort_order": 317,
+  "result": {
+    "item": "tacz_bnb:ballistic_dummy",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "minecraft:planks"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "minecraft:wool"
+      },
+      "count": 4
+    }
+  ]
+}

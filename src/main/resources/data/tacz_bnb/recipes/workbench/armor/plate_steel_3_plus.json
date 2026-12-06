@@ -1,0 +1,26 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "plates",
+  "faction": "us",
+  "tier": 2,
+  "sort_order": 274,
+  "result": {
+    "item": "tacz_bnb:plate_steel_3_plus",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 10
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/copper"
+      },
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "helmets",
+  "faction": "ru",
+  "tier": 2,
+  "sort_order": 15,
+  "result": {
+    "item": "tacz_bnb:helmet_zsh1_2m",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 10
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "tag": "forge:gems/lapis"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "tag": "forge:glass"
+      },
+      "count": 2
+    }
+  ]
+}

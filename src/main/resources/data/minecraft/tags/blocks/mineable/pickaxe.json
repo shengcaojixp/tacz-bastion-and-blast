@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tacz_bnb:ordnance_crate_iron",
+    "tacz_bnb:ordnance_crate_diamond",
+    "tacz_bnb:armor_workbench",
+    "tacz_bnb:ordnance_workbench"
+  ]
+}

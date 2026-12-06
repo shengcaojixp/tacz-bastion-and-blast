@@ -1,0 +1,32 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "misc",
+  "faction": "neutral",
+  "tier": 1,
+  "sort_order": 324,
+  "result": {
+    "item": "tacz_bnb:flag_patch_tactical",
+    "count": 2
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:green_wool"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:gray_wool"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:black_wool"
+      },
+      "count": 1
+    }
+  ]
+}

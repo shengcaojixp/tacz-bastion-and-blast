@@ -1,0 +1,32 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "armor",
+  "category": "plates",
+  "faction": "us",
+  "tier": 2,
+  "sort_order": 273,
+  "result": {
+    "item": "tacz_bnb:plate_nij_3",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:terracotta"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      },
+      "count": 2
+    }
+  ]
+}

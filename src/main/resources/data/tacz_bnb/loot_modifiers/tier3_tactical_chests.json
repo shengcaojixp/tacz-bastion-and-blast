@@ -1,0 +1,17 @@
+{
+  "type": "tacz_bnb:tactical_loot",
+  "conditions": [],
+  "target_tables": [
+    "minecraft:chests/woodland_mansion",
+    "minecraft:chests/stronghold_corridor",
+    "minecraft:chests/stronghold_crossing",
+    "minecraft:chests/stronghold_library",
+    "minecraft:chests/nether_bridge",
+    "minecraft:chests/underwater_ruin_big"
+  ],
+  "min_tier": 2,
+  "max_tier": 3,
+  "base_chance": 0.52,
+  "rolls": 2,
+  "pool_mode": "tactical"
+}

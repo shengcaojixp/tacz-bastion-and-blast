@@ -1,0 +1,32 @@
+{
+  "type": "tacz_bnb:workbench_crafting",
+  "station": "ordnance",
+  "category": "frag_blast",
+  "faction": "us",
+  "tier": 1,
+  "sort_order": 2,
+  "result": {
+    "item": "tacz_bnb:grenade_us_m26a1",
+    "count": 4
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "tag": "forge:gunpowder"
+      },
+      "count": 5
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:string"
+      },
+      "count": 1
+    }
+  ]
+}
